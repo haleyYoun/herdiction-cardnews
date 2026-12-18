@@ -1,0 +1,8 @@
+{"day":"wednesday","date":"sample","caption":"에어컨을 파워냉방으로 틀었다,\n\n여름이었다.",
+"slides":[
+{"type":"title","title_en":"Heat forecast","sub_ko":"아직도 더운 날씨 말할 때 HOT만 쓴다고?","items":[{"word":"Muggy","ko":"덥고 습해서 축축한"},{"word":"Stifling","ko":"숨 턱 막히는"},{"word":"Sweltering","ko":"땀이 줄줄 나게 푹푹 찌는"},{"word":"Scorching","ko":"살 타는 것처럼 뜨거운"}]},
+{"type":"expression","word":"muggy","ipa":"/ˈmʌɡi/","pron_ko":"머기","chip_title":"MUGGY","chip_sub":"seoul · now","meaning_ko":"덥고 습해서 공기가 축축한","bubbles":[{"side":"left","en":"why is it so muggy today","ko":"오늘 왜 이렇게 습해"},{"side":"right","en":"I know, i showered 20 mins ago and i'm already sticky","ko":"내말이, 나 20분 전에 샤워했는데 벌써 끈적거려"}],"tip_ko":"온도가 아니라 **습도**가 주인공.\n장마철 끈적거리는 느낌을 표현할 때 사용해봐."},
+{"type":"expression","word":"stifling","ipa":"/ˈstaɪflɪŋ/","pron_ko":"스타이플링","chip_title":"STIFLING","meaning_ko":"숨 턱 막히는 느낌","bubbles":[{"side":"left","en":"the subway had no ac this morning 😭","ko":"오늘 아침에 지하철에 에어컨 안 나왔음 😭"},{"side":"right","en":"You too? it was sooo stifling. i genuinely thought i was gonna pass out","ko":"너도? 진짜 숨이 막히더라. 나 진심 기절하는 줄 알았잖아"}],"tip_ko":"stifle이 \"**숨 막히게 하다**\"라는 뜻.\na stifling silence 처럼 분위기에도 쓸 수 있어."},
+{"type":"list","label":"SUMMER HEAT · 4 WORDS","title_en":"so which\none is it","rows":[{"ko":"공기가 축축하면 습하면","word":"muggy","pron_ko":"머기"},{"ko":"푹푹 찌는 더위에 숨이 막히면","word":"stifling","pron_ko":"스타이플링"},{"ko":"땀이 안 멈추면","word":"sweltering","pron_ko":"스웰터링"},{"ko":"살이 타들어가 듯 뜨거우면","word":"scorching","pron_ko":"스코-ㄹ칭"}],"footer_ko":"8월에 필요할걸? 캡처해놓자."},
+{"type":"outro","big":"it's hot","line_ko":"여름 내내 hot 하나로 버틸 순 없잖아.\n저장해놓고 더울 때 하나씩 꺼내 쓰는건 어때?"}
+]}

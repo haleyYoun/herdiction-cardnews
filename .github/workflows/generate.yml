@@ -1,0 +1,53 @@
+name: generate
+# Sun/Tue/Thu 09:00 KST: make the next day's cards and open a review issue.
+on:
+  schedule:
+    - cron: "0 0 * * 0,2,4"
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "monday / wednesday / friday"
+        required: true
+        default: wednesday
+      date:
+        description: "upload date YYYY-MM-DD (blank = tomorrow KST)"
+        required: false
+permissions:
+  contents: write
+  issues: write
+concurrency: cards
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          npm install
+          npx playwright install --with-deps chromium
+      - name: Pick day
+        id: pick
+        run: |
+          if [ -n "${{ inputs.day }}" ]; then DAY="${{ inputs.day }}"; DATE="${{ inputs.date }}"; else
+            DATE=$(TZ=Asia/Seoul date -d tomorrow +%F)
+            case $(TZ=Asia/Seoul date -d tomorrow +%u) in 1) DAY=monday;; 3) DAY=wednesday;; 5) DAY=friday;; *) echo "not a posting day"; exit 1;; esac
+          fi
+          [ -z "$DATE" ] && DATE=$(TZ=Asia/Seoul date -d tomorrow +%F)
+          echo "day=$DAY" >> $GITHUB_OUTPUT; echo "date=$DATE" >> $GITHUB_OUTPUT
+      - name: Generate content
+        env: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
+        run: python src/generate.py ${{ steps.pick.outputs.day }} --date ${{ steps.pick.outputs.date }}
+      - name: Render cards
+        run: node src/render.mjs posts/${{ steps.pick.outputs.date }}/content.json
+      - name: Commit
+        run: |
+          git config user.name "herdiction-bot"; git config user.email "actions@users.noreply.github.com"
+          git add posts && git commit -m "cards for ${{ steps.pick.outputs.date }}" && git push
+      - name: Open review issue
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: python src/review_issue.py ${{ steps.pick.outputs.date }}

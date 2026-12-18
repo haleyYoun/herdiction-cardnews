@@ -1,0 +1,12 @@
+{"day":"monday","date":"sample",
+"caption":"놀란 감독의 논란 총 정리\n\n#영어공부 #영어표현 #트렌드영어",
+"slides":[
+{"type":"cover","headline_en":"Christopher Nolan made a movie poor people literally *see less* of.","sub_ko":"가난하면 영화를 덜 봐야한다는게 대체 무슨 말이야","big_word":"gatekept?"},
+{"type":"trend","banner":"EVERY FRAME IN IMAX","title_en":"the internet is calling Nolan *elitist*","body_ko":"크리스토퍼 놀란의 〈오디세이〉는 전편을 IMAX 필름으로 찍은 첫 영화야. 근데 감독 의도대로 볼 수 있는 극장이 전 세계 딱 **41**곳 뿐. 나머지 극장에서는 화면의 **25%**가 잘려나가. 그래서 \"가난하면 영화를 덜 본다\"는 글이 **26M** 조회를 넘겼어.","quote":{"name":"film discourse","handle":"@filmtwt · 2d","text_en":"if you're poor you literally see less of the movie fr. 41 theaters?? that's just **gatekept**.","text_ko":"가난하면 영화도 못 보는거 실화냐. 고작 상영관 41개라고? 완전 게이트키핑이네"}},
+{"type":"word","word":"gatekeep","pos":"verb","ipa":"/ˈɡeɪtkiːp/","pron_ko":"게잇ㅌ-킵","meaning_ko":"장벽을 치다, 꽁꽁 싸매다","nuance_ko":"좋은 걸 나만 알고 남은 못 하게 공유하지 않음, 진입장벽을 높임","definition_en":"to keep something good to yourself so no one else can have it."},
+{"type":"context","bubbles":[{"side":"left","en":"did you see the odyssey??","ko":"너 오디세이 봤어??"},{"side":"right","en":"no bc it's imax only and there's none near me 😭","ko":"아니 그거 아이맥스에서만 하는데 우리 집 근처엔 아예 없음😭"},{"side":"left","en":"same 😭 nolan really **gatekept** a whole movie","ko":"나도😭 놀란 진짜 영화를 통째로 게이트키핑 하네ㅋㅋ"}],"notes":["bc = because. cuz 도 같은 뜻으로 많이 씀","same: \"나도 그래\". me too 보다 same 을 더 자주 사용됨","gatekeep: 좋은 걸 남들 못 보게 막는 행동"]},
+{"type":"nuance","left":"not sharing","right":"gatekeeping","body_ko":"그냥 안 알려주는 건 gatekeep 아냐. \"자격 되는 사람만 껴\"라며 선 긋는 게 진짜 gatekeeping. 그래서 41개 극장 얘기에 다들 열받은 거야.","example_en":"stop gatekeeping the brunch spot","example_ko":"그 브런치 맛집 혼자만 알지 말고 좀 공유해"},
+{"type":"bonus","title_en":"words all over *the discourse*","items":[{"term":"FOMO","desc_ko":"fear of missing out(놓치는 것에 대한 두려움)의 줄임말.","nuance_ko":"나만 빼고 다 하는 것 같은 그 초조함","example_en":"the imax fomo is real.","example_ko":"나만 빼고 다 아이맥스로 보는거 아님?"},{"term":"it's giving ___","desc_ko":"\"~한 느낌을 준다\"는 뜻. 뒤에 명사·형용사 붙여서 씀.","nuance_ko":"긍정 / 부정 다 사용 가능한 중립적인 슬랭","example_en":"41 theaters only? it's giving elitist.","example_ko":"상영관이 고작 41개? 가난통 오는데..."}]},
+{"type":"takeaway","line_en":"Good things aren't meant to be gatekept.","line_ko":"좋은 건 같이 좀 나누자."},
+{"type":"save","line_en":"save this for your next *group-chat debate.*","line_ko":"다음에 누가 gatekeep 하면 바로 써봐."}
+]}
